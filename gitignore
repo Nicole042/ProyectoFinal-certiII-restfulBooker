@@ -1,0 +1,13 @@
+# Archivos de compilación
+target/
+out/
+*.class
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+.DS_Store
+
